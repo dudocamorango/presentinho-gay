@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#09152c">
+
+    <meta name="description" content="Um pequeno universo e uma carta especial.">
+
+    <title>um céu para você ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="universe">
+
+        <!-- =====================================
+             CÉU ESTRELADO
+        ====================================== -->
+
+        <div class="background-glow"></div>
+
+        <div class="painting-frame">
+
+            <canvas
+                id="starry-night"
+                role="img"
+                aria-label="Uma interpretação animada em arte ASCII de A Noite Estrelada, com nuvens em movimento, estrelas, lua, cidade e cipreste."
+            ></canvas>
+
+        </div>
+
+        <div class="vignette"></div>
+
+
+        <!-- =====================================
+             1. POP-UP DA CARTA
+        ====================================== -->
+
+        <section
+            class="letter-intro"
+            id="letter-intro"
+            aria-hidden="true"
+        >
+
+            <div
+                class="intro-card"
+                role="dialog"
+                aria-labelledby="intro-title"
+            >
+
+                <div class="intro-decoration">✧</div>
+
+                <p class="intro-small">
+                    UMA PEQUENA SURPRESA
+                </p>
+
+                <h1 id="intro-title">
+                    chegou uma carta pra você.
+                    <br>
+                    <span>quer abrir ela?</span>
+                </h1>
+
+                <div class="intro-divider">
+                    <span></span>
+                    ✦
+                    <span></span>
+                </div>
+
+                <button
+                    class="yes-button"
+                    id="yes-button"
+                    type="button"
+                >
+                    quero abrir ♡
+                </button>
+
+                <p class="intro-footer">
+                    alguém preparou uma coisinha especial.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             2. ENVELOPE
+        ====================================== -->
+
+        <section
+            class="envelope-stage"
+            id="envelope-stage"
+            aria-hidden="true"
+        >
+
+            <div class="envelope-content">
+
+                <p class="envelope-caption">
+                    UMA CORRESPONDÊNCIA ESPECIAL
+                </p>
+
+                <div
+                    class="envelope"
+                    id="envelope"
+                    aria-label="Envelope azul com selo de estrela"
+                >
+
+                    <!-- Fundo do envelope -->
+                    <div class="envelope-back"></div>
+
+                    <!-- Papel dentro do envelope -->
+                    <div class="letter-slip">
+
+                        <span class="slip-decoration">✧</span>
+
+                        <span class="slip-text">
+                            para você
+                        </span>
+
+                        <span class="slip-decoration">♡</span>
+
+                    </div>
+
+                    <!-- Dobras laterais -->
+                    <div class="envelope-side-left"></div>
+
+                    <div class="envelope-side-right"></div>
+
+                    <!-- Frente -->
+                    <div class="envelope-front"></div>
+
+                    <!-- Aba de abertura -->
+                    <div class="envelope-flap"></div>
+
+                    <!-- Selo -->
+                    <div class="envelope-seal">
+                        ✦
+                    </div>
+
+                </div>
+
+                <p class="envelope-description">
+                    uma cartinha feita especialmente pra você.
+                </p>
+
+                <button
+                    class="open-letter-button"
+                    id="open-letter-button"
+                    type="button"
+                >
+                    abrir carta
+                    <span>↗</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             3. CARTA
+        ====================================== -->
+
+        <section
+            class="letter-reader"
+            id="letter-reader"
+            aria-hidden="true"
+        >
+
+            <article
+                class="letter-paper"
+                aria-labelledby="letter-title"
+            >
+
+                <!-- Cabeçalho -->
+
+                <header class="letter-header">
+
+                    <div class="paper-star">✧</div>
+
+                    <p class="paper-label">
+                        UMA CARTA ESCRITA SOB AS ESTRELAS
+                    </p>
+
+                    <h2 id="letter-title">
+                        para você, Estevão.
+                    </h2>
+
+                    <div class="paper-divider">
+                        ───── ✦ ─────
+                    </div>
+
+                </header>
+
+
+                <!-- Corpo da carta -->
+
+                <div class="letter-body">
+
+                    <p>
+                        é engraçado pensar em como algumas pessoas chegam na nossa vida sem que a gente esteja esperando e, quando percebemos, já se tornaram parte de praticamente tudo. você chegou de um jeito tão inesperado e, olha só, agora eu me pego pensando em você nas situações mais aleatórias possíveis.
+                    </p>
+
+                    <p>
+                        sei que a gente não se conhece há muito tempo, mas porra, tu se tornou tão importante pra mim. eu falo de você até pras paredes. qualquer coisa que acontece, por mais besta que seja, eu tenho vontade de te contar. vejo alguma coisa que me lembra você, escuto uma música e penso em você, e às vezes nem preciso de motivo pra ficar pensando no quanto gosto de estar contigo.
+                    </p>
+
+                    <p>
+                        acho que uma das coisas mais bonitas disso tudo é justamente poder conhecer você aos poucos. ainda existem tantas coisas que eu não sei sobre você, tantas histórias que ainda quero ouvir, tantas conversas que ainda quero ter. e eu gosto de saber que ainda temos muito o que descobrir um sobre o outro. não quero que as coisas precisem acontecer depressa, só quero aproveitar cada pedacinho do que estamos vivendo.
+                    </p>
+
+                    <p>
+                        inclusive, eu te dedico uma cena de JoJo's Bizarre Adventure, especificamente da quinta parte, episódio 21, no minuto 18:53, quando Abbacchio diz ao Bruno:
+                    </p>
+
+                    <blockquote class="special-quote">
+
+                        "Eu mesmo, originalmente, era um homem sem lugar pra ir ou pra chamar de lar. Hoje, o meu porto seguro, Bucciarati, é só o tempo em que estou com você."
+
+                        <span>✧</span>
+
+                    </blockquote>
+
+                    <p>
+                        esse "diálogo" me lembra muito o que sinto quando estou contigo. gosto da ideia de encontrar conforto em alguém, de perceber que a presença de uma pessoa pode tornar qualquer momento um pouco melhor. e acho que é isso que você tem sido pra mim. não porque eu precise de alguém para me sentir completa, mas porque, entre tantas coisas que acontecem durante o dia, estar com você é uma das coisas que eu genuinamente gosto.
+                    </p>
+
+                    <p>
+                        gosto dos seus abraços, dos seus beijos, das nossas conversas e até das pequenas coisas que talvez você nem perceba. gosto de descobrir seus gostos, ouvir você falar sobre o que gosta e conhecer cada vez mais a pessoa que você é. gosto de como você consegue me deixar tão boba com coisas que provavelmente nem imagina.
+                    </p>
+
+                    <p>
+                        e sinceramente, espero que a gente ainda tenha muito tempo pra viver essas coisas. quero conhecer mais de você, participar dos seus dias, compartilhar os meus e construir lembranças que, daqui a algum tempo, a gente possa recordar com carinho.
+                    </p>
+
+                    <p>
+                        não sei exatamente como colocar em palavras tudo isso, mas sei que gosto muito de você. muito mesmo. e se tem uma coisa que eu queria que você soubesse, é que sua chegada tem sido uma surpresa muito bonita na minha vida.
+                    </p>
+
+                    <p>
+                        obrigada por ser você e por me deixar conhecer um pouquinho mais de quem você é a cada dia. gosto de ter você por perto, Estevão.
+                    </p>
+
+                </div>
+
+
+                <!-- Assinatura -->
+
+                <footer class="letter-ending">
+
+                    <div class="ending-decoration">
+                        ✧ ───── ♡ ───── ✧
+                    </div>
+
+                    <p class="ending-message">
+                        com amor,
+                    </p>
+
+                    <span class="ending-signature">
+                        eduarda.
+                    </span>
+
+                    <div class="ending-star">
+                        ✦
+                    </div>
+
+                </footer>
+
+
+                <!-- Botão fechar -->
+
+                <button
+                    class="close-letter-button"
+                    id="close-letter-button"
+                    type="button"
+                >
+                    fechar carta ×
+                </button>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
